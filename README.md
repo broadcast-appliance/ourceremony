@@ -1,6 +1,6 @@
 **English** · [Español](README.es.md)
 
-<h1 align="center">Broadcast Appliance Actos</h1>
+<h1 align="center">OurCeremony</h1>
 
 <p align="center">
   <strong>Every name on screen, every moment on time.</strong><br>
@@ -14,11 +14,11 @@
 </p>
 
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/inicio.png" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
 </p>
 
 At a school ceremony, the same person usually plays the anthem, looks for the next name and films with a phone.
-Actos puts the whole programme in order. You press "Next", and the ceremony moves on.
+OurCeremony puts the whole programme in order. You press "Next", and the ceremony moves on.
 
 ## What you can do
 
@@ -35,6 +35,10 @@ Actos puts the whole programme in order. You press "Next", and the ceremony move
 
 ## Start from a ceremony, not from a blank screen
 
+<p align="center">
+  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+</p>
+
 | Template | When to use it |
 |---|---|
 | **National day or anniversary** | Anthem, flag and speeches |
@@ -46,7 +50,7 @@ ceremony, finish.
 Four themes change the whole look with one click: Courtyard, Autumn, Spring and Gala.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/temas.png" width="860">
+  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
 </p>
 
 ## Try it
@@ -59,12 +63,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/actos.git
+git clone https://github.com/broadcast-appliance/ourceremony.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../actos/BASE)"
+git checkout "$(cat ../ourceremony/BASE)"
 make deps
-make app VERSION_ARCHIVO=../actos/version.json BUILD_DIR=build/actos
+make app VERSION_ARCHIVO=../ourceremony/version.json BUILD_DIR=build/ourceremony
 ```
 
 These commands are for a Mac. The
@@ -80,7 +84,7 @@ need first and the steps for Windows.
 
 ## How it is made
 
-Actos is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
+OurCeremony is an edition of [Broadcast Appliance](https://github.com/blairq/broadcast-appliance), a free live
 production studio. It runs on the same engine and shows only what this job needs. This repository holds the
 settings of the edition; the program's code, and the place to report problems or contribute, is the main
 repository. The files here are generated from it, so changes belong there.
