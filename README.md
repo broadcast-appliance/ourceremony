@@ -63,12 +63,12 @@ You need Windows 10 (1809) or later, 64-bit, or a Mac with Apple Silicon and mac
 With both repositories side by side:
 
 ```bash
-git clone https://github.com/broadcast-appliance/ourceremony.git
+git clone https://github.com/broadcast-appliance/actos.git
 git clone https://github.com/blairq/broadcast-appliance.git
 cd broadcast-appliance
-git checkout "$(cat ../ourceremony/BASE)"
+git checkout "$(cat ../actos/BASE)"
 make deps
-make app VERSION_ARCHIVO=../ourceremony/version.json BUILD_DIR=build/ourceremony
+make app VERSION_ARCHIVO=../actos/version.json BUILD_DIR=build/actos
 ```
 
 These commands are for a Mac. The
