@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="capturas/en/trabajo.jpg" width="860">
+  <img alt="The start screen: templates, saved work and the assistant" src="docs/screenshots/en/start.jpg" width="860">
 </p>
 
 At a school ceremony, the same person usually plays the anthem, looks for the next name and films with a phone.
@@ -33,11 +33,11 @@ OurCeremony puts the whole programme in order. You press "Next", and the ceremon
 - **Ask for what you need in plain words.** "Set up the graduation with the list of graduates", "Write the
   closing words". The built-in assistant sets it up.
 
-## Start from a ceremony, not from a blank screen
-
 <p align="center">
-  <img alt="The start screen: templates, saved work and the assistant" src="capturas/en/inicio.jpg" width="860">
+  <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="docs/screenshots/en/work.jpg" width="860">
 </p>
+
+## Start from a ceremony, not from a blank screen
 
 | Template | When to use it |
 |---|---|
@@ -50,7 +50,7 @@ ceremony, finish.
 Four themes change the whole look with one click: Courtyard, Autumn, Spring and Gala.
 
 <p align="center">
-  <img alt="The same start screen in another theme" src="capturas/en/temas.jpg" width="860">
+  <img alt="The same start screen in another theme" src="docs/screenshots/en/themes.jpg" width="860">
 </p>
 
 ## Try it

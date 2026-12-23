@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="capturas/trabajo.jpg" width="860">
+  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="docs/screenshots/es/start.jpg" width="860">
 </p>
 
 En un acto, la misma persona suele poner el himno, buscar el nombre que sigue y filmar con el celular. OurCeremony
@@ -33,11 +33,11 @@ pone todo el programa en orden. Apretás «Siguiente» y el acto avanza.
 - **Pedir lo que necesitás con tus palabras.** «Armá la colación con la lista de egresados», «Escribí las palabras
   de cierre». El asistente incluido lo arma.
 
-## Arrancá con un acto armado, no con una pantalla vacía
-
 <p align="center">
-  <img alt="La pantalla de inicio: plantillas, lo guardado y el asistente" src="capturas/inicio.jpg" width="860">
+  <img alt="Trabajando: lo que ve el público, las escenas abajo y lo propio del oficio a los costados" src="docs/screenshots/es/work.jpg" width="860">
 </p>
+
+## Arrancá con un acto armado, no con una pantalla vacía
 
 | Plantilla | Para cuándo |
 |---|---|
@@ -50,7 +50,7 @@ el acto y terminar.
 Cuatro temas cambian todo el aspecto con un clic: Patio, Otoño, Primavera y Gala.
 
 <p align="center">
-  <img alt="La misma pantalla de inicio con otro tema" src="capturas/temas.jpg" width="860">
+  <img alt="La misma pantalla de inicio con otro tema" src="docs/screenshots/es/themes.jpg" width="860">
 </p>
 
 ## Probalo
