@@ -49,6 +49,10 @@ OurCeremony puts the whole programme in order. You press "Next moment", and the 
   <img alt="At work: what the audience sees, the scenes below and the tools for the job on the sides" src="docs/screenshots/en/work.jpg" width="860">
 </p>
 
+<p align="center">
+  <img alt="The page the audience opens on their phone or computer" src="docs/screenshots/en/page.jpg" width="600">
+</p>
+
 ## Start from a ceremony, not from a blank screen
 
 | Template | When to use it |
